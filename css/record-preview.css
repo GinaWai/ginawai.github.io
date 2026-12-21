@@ -1,0 +1,15 @@
+#site-record-player { position: fixed; inset: auto 0 0 auto; z-index: 1000; }
+#site-record-player summary { list-style: none; }
+#site-record-player summary::-webkit-details-marker { display: none; }
+#site-record-player summary:focus-visible { outline: 2px solid #258969; outline-offset: 6px; border-radius: 50%; }
+#site-record-player .site-record-panel {
+  box-sizing: border-box; position: fixed; right: 24px; bottom: 96px;
+  width: min(360px, calc(100vw - 48px)); max-height: calc(100vh - 108px);
+  overflow: auto; padding: 13px; border: 1px solid rgba(94,115,105,.35);
+  border-radius: 12px; background: Canvas; color: CanvasText;
+  box-shadow: 0 6px 28px rgba(0,0,0,.19);
+}
+#site-record-player .site-record-heading { margin-bottom: 9px; overflow-wrap: anywhere; }
+#site-record-player .site-record-heading span { display: block; font-size: .84em; }
+#site-record-player iframe { display: block; width: 100%; height: 170px; border: 0; border-radius: 6px; }
+#site-record-player .site-record-link { display: inline-block; margin-top: 8px; font-size: .85em; }
